@@ -24,8 +24,8 @@
   const JOKER4 = `<rect x="20" y="20" width="60" height="60" rx="8" fill="${YEL}" stroke="${NAVY}" stroke-width="3.4"/><path d="M26 26L74 74M74 26L26 74" stroke="${NAVY}" stroke-width="6" stroke-linecap="round"/>
     ${[[25, 25], [75, 25], [25, 75], [75, 75]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="18" fill="${WHITE}" stroke="${NAVY}" stroke-width="3.4"/>`).join('')}
     ${mini('square', 25, 25)}${mini('triangle', 75, 25)}${mini('pentagon', 25, 75)}${mini('circle', 75, 75)}`;
-  // the sign that goes with it: a green square with a smiley and a pencil, in a yellow disc
-  const SMILEY = `<circle cx="50" cy="50" r="46" fill="${YEL}" stroke="${NAVY}" stroke-width="4"/><rect x="20" y="20" width="60" height="60" rx="7" fill="${GREEN}" stroke="${NAVY}" stroke-width="3.6"/><circle cx="50" cy="49" r="21" fill="${CREAM}" stroke="${NAVY}" stroke-width="3"/>
+  // the sign that goes with it: a green square frame (see-through inside) with a smiley and a pencil, in a yellow disc
+  const SMILEY = `<circle cx="50" cy="50" r="46" fill="${YEL}" stroke="${NAVY}" stroke-width="4"/><rect x="23" y="23" width="54" height="54" rx="6" fill="none" stroke="${NAVY}" stroke-width="13"/><rect x="23" y="23" width="54" height="54" rx="6" fill="none" stroke="${GREEN}" stroke-width="7.6"/><circle cx="50" cy="49" r="21" fill="${CREAM}" stroke="${NAVY}" stroke-width="3"/>
     <circle cx="43" cy="44" r="3" fill="${NAVY}"/><circle cx="57" cy="44" r="3" fill="${NAVY}"/><path d="M42 55Q50 63 58 55" fill="none" stroke="${NAVY}" stroke-width="3" stroke-linecap="round"/>
     <g transform="translate(73 68) rotate(40)"><rect x="-4.2" y="-16" width="8.4" height="26" rx="1.6" fill="${WHITE}" stroke="${NAVY}" stroke-width="2.4"/><path d="M-4.2 10L0 18L4.2 10Z" fill="${YEL}" stroke="${NAVY}" stroke-width="2"/></g>`;
   // the sign on its post: x, y = centre top of the tile, k = scale, ground = where the post ends
